@@ -10,3 +10,8 @@ def token_count(text):
 def tail_token(text):
     parts = text.split()
     return parts[-1] if parts else ""
+
+
+def head_token(text):
+    parts = text.split()
+    return parts[0] if parts else ""
